@@ -1,6 +1,6 @@
 # ReClip gallery
 
-All three 2160 × 1350 previews show the running ReClip web app. The English captions use SF Pro Display Bold. The browser windows have equal side margins and meet the bottom edge of each image.
+All three 2160 × 1350 previews show the running ReClip web app. The two-line English captions use SF Pro Display Bold. Each browser frame starts at x = 224 and y = 462, spans 1710 pixels and extends to the last row at y = 1349.
 
 | File | Source and scene |
 | --- | --- |
