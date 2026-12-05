@@ -1,6 +1,6 @@
 # Drop store artwork
 
-The three 2160 × 1350 previews use actual Drop interfaces from the release packaged in Denny’s Community Store. Each browser is inset 216 pixels on both sides and meets the bottom edge. The captions use SF Pro Display Bold.
+The three 2160 × 1350 previews use actual Drop interfaces from the release packaged in Denny’s Community Store. The browser frame in each preview starts at (224, 462), measures 1710 × 888 pixels and ends on the last row of the canvas. The captions use SF Pro Display Bold.
 
 | Asset | Original artwork or interface |
 | --- | --- |
