@@ -1,6 +1,6 @@
 # Initiative gallery
 
-The icon and interface images come from Beyonders Studio’s Initiative 0.82.0 release. The blue cube, task-card and calendar backgrounds were drawn for this store. The browser windows sit 216 pixels inside each side and meet the bottom edge. Each 2160 × 1350 preview uses SF Pro Display Bold.
+The icon and interface images come from Beyonders Studio’s Initiative 0.82.0 release. The blue cube, task-card and calendar backgrounds were drawn for this store. Each 2160 × 1350 preview uses SF Pro Display Bold. The browser frame begins at (224, 462), measures 1710 × 888 pixels and runs through the final pixel row. The screenshots retain their original proportions.
 
 | File | Original artwork or application view |
 | --- | --- |
