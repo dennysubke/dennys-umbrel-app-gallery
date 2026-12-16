@@ -1,0 +1,33 @@
+DMS App Store
+Copyright 2026 Thomas Meissner
+
+Dieses Repository (Vorlagen, Werkzeuge, erzeugte Store-Einträge) steht unter
+der Apache License, Version 2.0 (siehe LICENSE). Das DMS selbst und seine
+Images stehen unter der Lizenz im Repository motom001/dms.
+
+Ablago
+Copyright 2026 Thomas Meissner
+
+Dieses Produkt steht ab Version 0.93.0 unter der Apache License, Version 2.0
+(siehe LICENSE). Versionen bis einschließlich 0.92.0 wurden unter der
+GNU Affero General Public License v3.0 (AGPL-3.0-only) veröffentlicht und
+bleiben unter dieser Lizenz.
+
+Name und Logo von Ablago (web/public/, docs/marke/ und die Handbücher, übernommen aus
+motom001/dms-website, Ordner marke/) sind von der Apache-2.0-Lizenz nicht erfasst
+(Abschnitt 6 der Lizenz). Ein Fork verwendet einen eigenen Namen und ein eigenes Logo.
+
+Die Symbole der Oberfläche (web/src/Symbol.tsx, web/src/ansichtsymbol-formen.ts) stammen aus Lucide
+(https://lucide.dev), ISC-Lizenz:
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part
+of Feather (MIT). All other copyright (c) for Lucide are held by Lucide
+Contributors 2022.
+Die Ansichtssymbole (web/src/ansichtsymbol-formen.ts) stammen seit #1519 aus lucide-static 1.76.0:
+Copyright (c) 2026 Lucide Icons and Contributors (ISC); die aus Feather abgeleiteten Symbole
+Copyright (c) 2013-present Cole Bemis (MIT).
+
+Die Schriften für die PDFs, die Ablago selbst erzeugt (server/schriften/: Noto Sans, Noto Sans Mono,
+gekürzt mit server/werkzeuge/schriften/aufbereiten.py), stammen aus dem Noto-Projekt
+(https://github.com/notofonts/latin-greek-cyrillic) und stehen unter der SIL Open Font License,
+Version 1.1 (server/schriften/OFL.txt):
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
